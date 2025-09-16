@@ -1,0 +1,26 @@
+public enum WorldParameterStyle
+{
+	FirstRoleNum = 1,
+	FirstRoleSex = 2,
+	FirstRoleXue = 3,
+	FirstRoleSpouse = 4,
+	FirstRoleSpouseBoy = 5,
+	AddSectRoles = 6,
+	SectAddBangRoles = 7,
+	OtherAddBangRoles = 8,
+	SkillAddBangRoles = 9,
+	MasterRoles = 10,
+	AllAttributeRoles = 11,
+	FirstRoleAllItem = 12,
+	FirstRoleLikeItem = 13,
+	FirstRoleAge = 14,
+	DayMiao = 15,
+	FirstRoleGale = 17,
+	WuXueNum = 18,
+	JiaDianMax = 19,
+	JiaDianMin = 20,
+	ItemStyle = 21,
+	ItemNum = 22,
+	OtherSxNum = 23,
+	AddMijiPro = 49
+}

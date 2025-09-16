@@ -1,0 +1,20 @@
+public enum SliderType
+{
+	Com,
+	Ore,
+	MedicinalMaterials,
+	CleftWood,
+	CatchSilkworms,
+	Esoterica,
+	ChongHole,
+	CutThrough,
+	BrokenLens,
+	BecomeSworn,
+	BridalChamber,
+	Couple,
+	Dekimrane,
+	GetMarried,
+	Interflow,
+	UnCouple,
+	DisarmEnemy
+}

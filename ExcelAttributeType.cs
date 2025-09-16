@@ -1,0 +1,28 @@
+public enum ExcelAttributeType
+{
+	Unknown,
+	force,
+	soma,
+	agile,
+	@internal,
+	act,
+	min_act,
+	max_act,
+	def,
+	hp,
+	mp,
+	hp_max,
+	mp_max,
+	aim,
+	block,
+	evade,
+	critical,
+	damage,
+	dedamage,
+	penetrate,
+	avoid,
+	reply_hp,
+	reply_mp,
+	back,
+	counter
+}

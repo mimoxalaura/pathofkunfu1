@@ -1,0 +1,28 @@
+public enum BossBuffType
+{
+	None,
+	BossBuffType_GZ,
+	BossBuffType_BT,
+	BossBuffType_Wd,
+	BossBuffType_QXZ,
+	BossBuffType_CSZQ,
+	BossBuffType_FY,
+	BossBuffType_GJL,
+	BossBuffType_HFQX,
+	BossBuffType_NJZZ,
+	BossBuffType_MZ,
+	BossBuffType_SB,
+	BossBuffType_SD,
+	BossBuffType_XX,
+	BossBuffType_FS,
+	BossBuffType_BJ,
+	BossBuffType_MB,
+	BossBuffType_BS,
+	BossBuffType_WL,
+	BossBuffType_JG,
+	BossBuffType_SF,
+	BossBuffType_NX,
+	BossBuffType_WX,
+	BossBuffType_TLHF,
+	BossBuffType_TLSX
+}

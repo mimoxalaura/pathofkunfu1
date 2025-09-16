@@ -1,0 +1,28 @@
+public enum ConstParameterStyle
+{
+	InbornStartNum = 24,
+	SxStartNum,
+	GjStartNum,
+	YdStartNum,
+	MzStartNum,
+	SbStartNum,
+	FyStartNum,
+	QxStartNum,
+	QxHfStartNum,
+	TlHfStartNum,
+	NjZzStartNum,
+	WxzStartNum,
+	TlStartNum,
+	YlStartNum,
+	ArchiveNum,
+	AgerNum,
+	SpanNum,
+	FriendsNum,
+	TgymNum,
+	YjhxNum,
+	JiaoQingNum,
+	BaoShangNum,
+	JianBAONum,
+	ZhenQiSxNum,
+	TiLiShangXianNum
+}
